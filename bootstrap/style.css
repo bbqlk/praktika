@@ -1,0 +1,12 @@
+.slogan{
+    padding-left: 0;
+}
+.logo-text{
+    font-size: 24px;
+    padding-left: 30px;
+}
+.logo{
+    background-color: #fef6e4;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}

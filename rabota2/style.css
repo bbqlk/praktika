@@ -1,0 +1,128 @@
+body{
+    background-color: rgb(250, 245, 255);
+    font-family: 'Inter', sans-serif;
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+#main-menu{
+    margin: auto;
+    width: 93%;
+    background-color: rgb(126, 34, 206);
+    padding: 5px 20px;
+}
+.navbar-collapse {
+    flex-grow: 0;
+}
+.navbar-brand{
+    font-family: 'Inter', sans-serif;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+}
+.main-menu-link{
+    font-family: 'Inter', sans-serif;
+    color: white;
+    margin-right: 12px;
+    font-size: 1rem;
+    transition: 0.2s ease;
+}
+.main-menu-link:hover{
+    color: #dbc3d2;
+}
+.main-menu-link:focus{
+    color: white;
+}
+.main-menu-link:focus:hover{
+    color: #dbc3d2;
+}
+.navbar-brand:hover{
+    color: white;
+}
+.navbar-brand:focus{
+    color: white;
+}
+.block-started{
+    width: 93%;
+    margin: auto;
+    background: linear-gradient(135deg, #8b5cf6 0%, #d946ef 100%);
+    display: flex;
+    flex-direction: column;
+    padding: 90px 50px;
+    padding-bottom: 40px;
+} 
+.block-started h1{
+    color: white;
+    font-weight: bold;
+    font-size: 3rem;
+    margin: 25px auto;
+    margin-top: 30px;
+}
+.block-started p{
+    color: white;
+    margin:auto;
+    font-size: 1.2rem;
+}
+#block1-button{
+    display: flex;
+    margin: 38px auto;
+}
+#btn-get-started{
+    background-color: white;
+    border: 2px solid white;
+    color: #7e22ce;
+    border-radius: 30px;
+    padding: 10px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-right: 20px;
+}
+#btn-learn-more{
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-right: 20px;
+}
+.block-indicators{
+    width: 93%;
+    margin: auto;
+    background: white;
+    padding: 70px 10px;
+}
+.block-indicators{
+    display: flex;
+    justify-content: space-around;
+}
+.indicators h1{
+    color: #7e22ce;
+    font-weight: bold;
+    justify-self: center;
+    margin-bottom: 20px;
+}
+.indicators p{
+    color: #888;
+}
+.block-services{
+    width: 93%;
+    margin: auto;
+    background: #f5f3ff;
+    display: flex;
+    flex-direction: column;
+    padding: 90px 50px;
+    padding-bottom: 40px;
+}
+.block-services h1{
+    font-size: 2.3rem;
+    color: #611b9e;
+    font-weight: bold;
+    margin: auto;
+}
+.block-services p{
+    
+}
